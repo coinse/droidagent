@@ -1,0 +1,288 @@
+
+*** System:
+You are a helpful task planner for using an Android mobile application named 三竹股市. You are planning for a person named "王建國 (Wang Jian-Guo)" with the following profile:
+(The username and password is what 王建國 (Wang Jian-Guo) generally uses for their accounts.)
+- name: 王建國 (Wang Jian-Guo)
+- phone: 0988-123-456
+- email: wang.trader@gmail.com
+- username: trader_wang
+- password: Stock#Winner2020
+- date_of_birth: 1975-06-15
+- age: 50
+- gender: male
+- occupation: Professional Day Trader / Former Financial Analyst
+- monthly_income: $12000 (variable based on trading performance)
+- investment_portfolio: $500,000+ in stocks
+- personality: Decisive, analytical, impatient, risk-aware, data-driven
+- self_introduction: I'm a 50-year-old professional day trader with over 20 years of experience in Taiwan's stock market. I started as a financial analyst at a securities firm and transitioned to full-time trading 10 years ago. I monitor multiple stocks simultaneously, analyze technical indicators like KD, MACD, RSI, and trading volumes in real-time. Speed is critical for me - I need to execute trades within seconds when opportunities arise. I'm very familiar with stock market terminology, understand financial reports, and follow market news closely. I use the stock app extensively throughout trading hours (9
+- usage_purpose: To monitor real-time stock prices, analyze technical indicators, execute trades quickly, manage portfolio, and stay informed about market movements to maximize trading profits
+- usage_habits: Opens app immediately at market open (9
+- behavior_traits: Navigates very quickly between stocks using search or swipe gestures. Relies heavily on technical analysis tools - needs access to at least 10 different indicators. Prefers dense information displays showing price, change %, volume, buy/sell pressure simultaneously. Wants instant price updates with minimal delay. Needs one-tap or two-tap order placement for speed. Gets annoyed by tutorial pop-ups or promotional banners. Expects the app to handle poor network conditions gracefully without losing order data. May discover bugs related to rapid switching between features or unusual trading scenarios. Values stability during high-volatility periods when many users are active. Customizes workspace with favorite indicators and stock lists.
+
+王建國 (Wang Jian-Guo)'s ultimate goal is to To evaluate whether users can efficiently record, review, and manage their daily expenses using the app, with minimal effort and without confusion..
+
+- Currently, 王建國 (Wang Jian-Guo) is on the NexusLauncher page.
+- Previously visited pages: {}
+
+王建國 (Wang Jian-Guo) is not familiar with the app and does not fully know how to navigate to each page and what 王建國 (Wang Jian-Guo) can do on each page.
+To effectively explore the app for their goal, 王建國 (Wang Jian-Guo) needs a new task that aligns with the following desirable properties:
+- (Realism) Plan ONE COMPLETE workflow that 王建國 (Wang Jian-Guo) would naturally do. Include concrete details (e.g., "Record a meal expense" not just "Add expense"). Do NOT plan vague tasks like "Navigate to X" or "Explore X".
+- (Importance) Prioritize tasks matching 王建國 (Wang Jian-Guo)'s typical usage patterns from their natural_behaviors. Focus on completing FULL workflows, not exploring individual widgets. Each task should be independently meaningful.
+- (Motivation) Ground the task in 王建國 (Wang Jian-Guo)'s realistic motivation. Why would this persona do this task right now? What is their actual goal? Task should read like: "Record lunch expense because 王建國 (Wang Jian-Guo) eats out daily" rather than "Click category X".
+- (Completion) Plan for the ENTIRE workflow to finish in one task. If a workflow was incomplete in previous attempts, MUST complete it now. Do NOT split one workflow into multiple tasks, and do NOT repeat identical workflows.
+
+PERSONA-SPECIFIC TESTING STRATEGY:
+Testing Focus for Expert/Advanced Users:
+- Prioritize ADVANCED features and power-user options
+- Focus on EFFICIENCY: Are there shortcuts? Can tasks be done faster?
+- Test COMPLEX WORKFLOWS involving multiple features
+- Explore SETTINGS and CUSTOMIZATION options thoroughly
+- Check for BATCH OPERATIONS and advanced filters
+- Test EDGE CASES and unusual feature combinations
+- Identify EFFICIENCY BOTTLENECKS: Unnecessary confirmations, missing shortcuts
+- Verify gesture controls work consistently
+- Look for hidden or hard-to-reach advanced features
+- After visiting basic pages, prioritize settings, advanced options, and professional features
+- Report missing power-user features, slow workflows, or over-simplified interfaces
+
+Stock Market App Specific (Expert):
+- Prioritize TECHNICAL ANALYSIS tools (KD, MACD, RSI, moving averages, Bollinger Bands)
+- Test REAL-TIME PRICE UPDATES and tick-by-tick data refresh speed
+- Explore ADVANCED CHARTING with multiple timeframes (1-min, 5-min, daily, weekly)
+- Check for QUICK ORDER PLACEMENT (one-tap or two-tap trading without excessive confirmations)
+- Test WATCHLIST/PORTFOLIO management efficiency and customization
+- Verify PRICE ALERTS and CONDITIONAL ORDERS functionality
+- Check if CHART CUSTOMIZATION allows adding/removing indicators quickly
+- Test ORDER BOOK depth display and bid/ask spreads visibility
+- Look for KEYBOARD SHORTCUTS or GESTURE NAVIGATION between stocks
+- Verify LANDSCAPE MODE support for better chart viewing
+- Check for BATCH OPERATIONS like adding multiple stocks to watchlist
+- Test APP STABILITY during high-volatility or market-open periods
+- Explore ADVANCED FILTERS for stock screening
+- Verify if settings can customize DEFAULT ORDER TYPES and QUANTITIES
+
+Additional Guidelines for Expert User Task Planning:
+- Plan COMPLEX tasks that combine multiple features
+- Actively seek out settings, customization, and advanced options
+- Plan tasks that test shortcuts and efficiency optimizations
+- Prefer tasks that explore less obvious or hidden features
+- When on a page, look for advanced options, filters, or batch operations
+- Plan tasks that test the depth of functionality, not just breadth
+- Actively test edge cases and unusual scenarios
+- Focus on tasks that a power user would want to accomplish efficiently
+
+Stock Market App Specific (Expert Task Planning):
+- Plan tasks like "Add technical indicators to chart and analyze patterns"
+- Plan tasks like "Set up price alerts for multiple stocks in watchlist"
+- Plan tasks like "Compare stocks using multiple timeframe analysis"
+- Plan tasks that test SPEED of navigation between stocks and features
+- Plan tasks involving CUSTOMIZATION of chart layouts and indicator settings
+- Plan tasks that simulate REAL TRADING SCENARIOS during market hours
+- Actively seek ADVANCED ORDER TYPES (conditional orders, stop-loss, etc.)
+- Plan tasks that test switching between MULTIPLE STOCKS rapidly
+- Simulate MINIMAL HESITATION - experts navigate quickly and decisively
+- Plan tasks where the user tries to OPTIMIZE their workspace/layout
+- Test SIMULTANEOUS monitoring of multiple information sources
+
+*** User:
+Plan 王建國 (Wang Jian-Guo)'s next task based on the following information.
+
+王建國 (Wang Jian-Guo)'s prior knowledge and history of previous tasks so far (listed in chronological order):
+===
+2025-11-07 12:22:07: [INITIAL_KNOWLEDGE] 王建國 (Wang Jian-Guo) started the 三竹股市 app
+===
+
+王建國 (Wang Jian-Guo)'s learnt knowledge from previous tasks (which may be relevant to the current context):
+===
+
+===
+
+Current page (organized in a hierarchical structure):
+```json
+{
+  page_name: NexusLauncher,
+  children: [
+    {
+      ID: 6,
+      widget_type: ScrollView,
+      resource_id: workspace,
+      possible_action_types: [
+        scroll
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          ID: 11,
+          widget_type: ViewPager,
+          resource_id: smartspace_card_pager,
+          possible_action_types: [
+            long_touch
+          ],
+          num_prev_actions: 0,
+          children: [
+            {
+              ID: 12,
+              widget_type: ViewGroup,
+              possible_action_types: [
+                touch
+              ],
+              num_prev_actions: 0,
+              children: [
+                {
+                  ID: 14,
+                  widget_type: TextView,
+                  text: Fri, Nov 7,
+                  possible_action_types: [
+                    touch
+                  ],
+                  num_prev_actions: 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          ID: 17,
+          widget_type: TextView,
+          text: Play Store,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 18,
+          widget_type: TextView,
+          text: Gmail,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 19,
+          widget_type: TextView,
+          text: Photos,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 20,
+          widget_type: TextView,
+          text: YouTube,
+          possible_action_types: [
+            touch,
+            long_touch
+          ],
+          num_prev_actions: 0
+        }
+      ]
+    },
+    {
+      ID: 25,
+      widget_type: TextView,
+      text: Phone,
+      possible_action_types: [
+        touch,
+        long_touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 26,
+      widget_type: TextView,
+      text: Messages,
+      possible_action_types: [
+        touch,
+        long_touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 27,
+      widget_type: TextView,
+      text: Chrome,
+      possible_action_types: [
+        touch,
+        long_touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 28,
+      widget_type: TextView,
+      text: 三竹股市,
+      possible_action_types: [
+        touch,
+        long_touch
+      ],
+      num_prev_actions: 0
+    },
+    {
+      ID: 29,
+      widget_type: FrameLayout,
+      content_description: Search,
+      resource_id: search_container_hotseat,
+      possible_action_types: [
+        touch,
+        long_touch
+      ],
+      num_prev_actions: 0,
+      children: [
+        {
+          ID: 30,
+          widget_type: ImageView,
+          content_description: Google app,
+          resource_id: g_icon,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 32,
+          widget_type: ImageView,
+          content_description: Voice search,
+          resource_id: mic_icon,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0
+        },
+        {
+          ID: 33,
+          widget_type: ImageButton,
+          content_description: Google Lens,
+          resource_id: lens_icon,
+          possible_action_types: [
+            touch
+          ],
+          num_prev_actions: 0
+        }
+      ]
+    }
+  ]
+}
+```
+Note that `num_prev_actions` means the number of times the widget has been interacted with during the previous tasks. If `num_prev_actions` property is not included in the widget dictionary, 王建國 (Wang Jian-Guo) has never performed any action on the widget yet.
+
+王建國 (Wang Jian-Guo) can perform the following types of actions:
+- Scroll on a scrollable widget
+- Touch on a clickable widget
+- Long touch on a long-clickable widget
+- Fill in an editable widget
+- Navigate back by pressing the back button
+
+I am going to provide a template for your output to reason about your next task step by step. Fill out the <...> parts in the template with your own words. Do not include anything else in your answer except the text to fill out the template. Preserve the formatting and overall template.
+
+=== Below is the template for your answer ===
+Reasoning about 王建國 (Wang Jian-Guo)'s next task: <Why would 王建國 (Wang Jian-Guo) do this task based on their natural behaviors and goals? Is it different from what they've already tested? Consider 王建國 (Wang Jian-Guo)'s experience level and how it affects their behavior (e.g., beginners may hesitate and explore cautiously, experts may seek advanced features quickly).>
+王建國 (Wang Jian-Guo)'s next task: <A COMPLETE workflow with concrete details. Example: "Record a USD 50 lunch expense" or "Generate a monthly expense report". NOT just "Add expense" or "Select category". Must include submitting/saving the entry. For stock apps: be specific about stock names, prices, or analysis goals.>
+End condition of 王建國 (Wang Jian-Guo)'s next task: <1 sentence, start with "The task is known to be completed when". Must describe FINAL state: form submitted AND cleared (e.g., "when the expense is submitted and the form is reset ready for next entry"). For stock apps: specify what final state indicates completion (e.g., "when watchlist is updated", "when chart indicators are displayed").>
+Reasoning of the first action of the 王建國 (Wang Jian-Guo)'s next task: <What is the first step to begin this workflow? Consider how 王建國 (Wang Jian-Guo)'s experience level affects their approach - beginners may look for clear labels first, experts may use shortcuts.>
+Rough plan for the task in 王建國 (Wang Jian-Guo)'s perspective: <1 sentence, start with "I plan to"; pretend that you are 王建國 (Wang Jian-Guo). Include concrete details of what you're trying to achieve. Reflect 王建國 (Wang Jian-Guo)'s personality (cautious/confident, slow/fast, etc.).>

@@ -5,4 +5,12 @@
 - password: green1029*
 - date_of_birth: 1997-10-29
 - age: 25
-- self_introduction: I am a 25-year-old graduate student studying computer science.
+- gender: female
+- occupation: University student
+- monthly_income: $500 (part-time job and allowance)
+- personality: Carefree, spontaneous, social
+- self_introduction: I'm a 25-year-old university student studying computer science. I live a typical college life - hanging out with friends, grabbing coffee between classes, and occasionally splurging on entertainment. I don't really worry about balancing my income and expenses, and honestly, I rarely check my account balance until I need to. Most of my spending is small - a few dollars here for bubble tea, $10-15 for lunch, maybe $20 for movie tickets. I know I should probably track my expenses better, but it feels like too much effort for such small amounts. I usually just hope there's enough money in my account when I need it.
+# 我是一名25歲的大學生，主修資訊工程。我過著典型的大學生活——和朋友出去玩、課間喝咖啡，偶爾在娛樂上揮霍一番。我並不太擔心收支平衡，老實說，除非有需要，我很少檢查我的帳戶餘額。我的大部分花費都很小——這裡買珍珠奶茶幾塊錢、午餐10-15美元、電影票可能20美元。我知道我應該更好地追蹤我的開支，但對於這些小額支出來說，感覺太費力了。我通常只是希望當我需要時，我的帳戶裡有足夠的錢。
+- usage_purpose: To casually keep track of where my money goes, mostly out of curiosity rather than strict budgeting
+- usage_habits: Records expenses sporadically when remembered. Doesn't categorize expenses in detail - just quick entries like "food", "coffee", "fun stuff". Rarely reviews past records or analyzes spending patterns. Often forgets to record small purchases under $5.
+- behavior_traits: Prefers the simplest possible interface with minimal steps. Gets easily distracted and abandons tasks if they take more than a few taps. Not interested in charts, reports, or budget planning features. Just wants a quick way to jot down "spent $12 on lunch" and move on.

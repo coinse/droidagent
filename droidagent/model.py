@@ -60,7 +60,8 @@ def zip_messages(system_message, user_messages, assistant_messages):
         "conversation": conversation
     }
 
-def get_next_assistant_message(system_message, user_messages, assistant_messages=[], functions=[], model="gpt-3.5-turbo-16k-0613", max_tokens=MAX_TOKENS, function_call_option=None):
+def get_next_assistant_message(system_message, user_messages, assistant_messages=[], functions=[], model="gpt-4o-mini", max_tokens=MAX_TOKENS, function_call_option=None):
+
     # If model is gpt-3.5-turbo-16k-0613 but the tokens in the prompt are less than 4000 tokens, use gpt-3.5-turbo-0613 instead
     if model == "gpt-3.5-turbo-16k-0613" and len(stringify_prompt(zip_messages(system_message, user_messages, assistant_messages))) < 8000: # approximately 4000 tokens
         model = "gpt-3.5-turbo-0613"

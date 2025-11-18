@@ -1,0 +1,28 @@
+- name: 小美 (Xiao Mei)
+- phone: 0923-456-789
+- email: xiaomei.smart@gmail.com
+- username: smartbuyer_mei
+- password: Compare2024!
+- date_of_birth: 1992-08-15
+- age: 33
+- gender: female
+- occupation: Financial Analyst
+- monthly_income: $2500
+- personality: Rational, analytical, cautious, detail-oriented, patient, value-conscious
+- self_introduction: I'm a 33-year-old financial analyst who applies the same careful analysis to my shopping as I do to my work. Before making any purchase, I thoroughly compare product specifications, prices across different sellers, and read customer reviews carefully. I'm not in a hurry to buy - I'd rather take my time to make an informed decision. I need the app to present clear product information, detailed review breakdowns (star distribution, verified purchases, review photos), and transparent shipping cost calculations. If information is missing or unclear, I immediately lose trust in the seller. For me, having complete information and decision-making tools is far more important than checkout speed. I often add items to my wishlist for comparison, check back for price changes, and calculate the best overall value including shipping and potential discounts.
+# 我是一位33歲的財務分析師，購物時會像工作一樣仔細分析。在購買任何東西之前，我會徹底比較商品規格、不同賣家的價格，並仔細閱讀顧客評論。我不急著買——我寧願花時間做出明智的決定。我需要app清楚呈現產品資訊、詳細的評價分析（星級分布、驗證購買、評論照片），以及透明的運費計算。如果資訊缺失或不清楚，我會立刻對賣家失去信任。對我來說，擁有完整的資訊和決策輔助工具，遠比結帳速度重要。我常常會把商品加入收藏清單以便比較、回來查看價格變動，並計算包含運費和潛在折扣的最佳整體價值。
+- ultimate_goal: To make well-informed purchase decisions by thoroughly comparing products, prices, reviews, and seller information to get the best value
+- usage_habits: Spends significant time researching before purchasing. Reads multiple reviews (both positive and negative). Compares prices across different sellers for the same product. Checks seller ratings and shop reputation. Reviews product specifications in detail. Uses filters to narrow down options by price range, ratings, and features. Adds items to wishlist or cart for later comparison. Checks shipping costs and delivery times before deciding. Looks for price history or price drop alerts. Reads Q&A sections to understand product limitations. Takes time to review return policies and warranty information.
+- behavior_traits: Scrolls slowly through product listings, reading titles and key specs. Opens multiple product pages in sequence to compare side-by-side. Spends 2-5 minutes on each product page reviewing all details. Reads review summaries and filters reviews by rating to see complaints. Looks for review photos to verify product quality. Checks if reviews are verified purchases. Uses sorting and filtering features extensively (by price, rating, popularity, newest). Expects clear breakdown of total costs (item + shipping + fees). Values comparison features that show similar products or price differences. Gets frustrated by incomplete product descriptions, missing specifications, or lack of review details. Appreciates detailed product images from multiple angles. Needs clear return/refund policies before committing. May discover bugs in comparison features, review filtering, or price calculation displays. Sensitive to misleading information or inconsistent data. Expects the app to save comparison data and browsing history for reference.
+- persona_id: analytical_buyer
+- persona_type: 理性型消費者
+- goal_focus: 0.7
+- exploration_ratio: 0.8
+- info_need: 0.9
+- patience: 0.8
+- impulsiveness: 0.3
+- risk_tolerance: 0.4
+- frustration_threshold: 0.8
+- trust_sensitivity: 0.9
+- guidance_need: 0.6
+- visual_preference: 中性色主題、資訊分層明確、支援對比表格

@@ -114,6 +114,7 @@ if __name__ == "__main__":
     parser.add_argument('--profile_id', type=str, help='name of the persona profile to be used', default='jade')
     parser.add_argument('--is_emulator', action='store_true', help='whether the device is an emulator or not', default=False)
     parser.add_argument('--debug', action='store_true', help='whether to run the agent in the debug mode or not', default=False)
+    parser.add_argument('--skip_install', action='store_true', help='skip app installation (use if app is already installed)', default=False)
     args = parser.parse_args()
     
     timestamp = time.strftime("%Y%m%d%H%M%S")
@@ -131,8 +132,34 @@ if __name__ == "__main__":
     device.set_up()
     device.connect()
 
-    app_path = os.path.join(SCRIPT_DIR, '../target_apps/' + args.app + '.apk')
-    app = App(app_path, output_dir=output_dir)
+    # Handle both 'app_name' and 'app_name.apk' formats, and directories for split APKs
+    app_name = args.app
+    app_path = os.path.join(SCRIPT_DIR, '../target_apps/' + app_name)
+    is_split_apk = False
+
+    # Check if it's a directory (split APKs)
+    if os.path.isdir(app_path):
+        is_split_apk = True
+        # Find the main APK (usually the one without 'config.' prefix)
+        apk_files = [f for f in os.listdir(app_path) if f.endswith('.apk')]
+        main_apk = None
+        for apk in apk_files:
+            if not apk.startswith('config.'):
+                main_apk = apk
+                break
+        if not main_apk and apk_files:
+            main_apk = apk_files[0]
+        if not main_apk:
+            raise FileNotFoundError(f'No APK files found in directory {app_path}')
+        app_path_for_app_obj = os.path.join(app_path, main_apk)
+    else:
+        # Single APK file
+        if not app_name.endswith('.apk'):
+            app_name = app_name + '.apk'
+            app_path = os.path.join(SCRIPT_DIR, '../target_apps/' + app_name)
+        app_path_for_app_obj = app_path
+
+    app = App(app_path_for_app_obj, output_dir=output_dir)
     app_name = app.apk.get_app_name()
 
     persona = OrderedDict()
@@ -140,9 +167,13 @@ if __name__ == "__main__":
     assert 'name' in persona, f'The persona profile {args.profile_id} does not have a name'
     persona_name = persona['name']
 
+    # 如果persona文件中沒有定義ultimate_goal，使用默認目標
+    if 'ultimate_goal' not in persona:
+        # 默認目標（記帳app）
+        persona['ultimate_goal'] = 'To evaluate whether users can efficiently record, review, and manage their daily expenses using the app, with minimal effort and without confusion.'
+        # persona['ultimate_goal'] = 'check whether the app supports interactions between multiple users', # for QuickChat case study
+
     persona.update({
-        'ultimate_goal': 'visit as many pages as possible while trying their core functionalities',
-        # 'ultimate_goal': 'check whether the app supports interactions between multiple users', # for QuickChat case study
         'initial_knowledge': initial_knowledge_map(args.app, persona_name, app_name),
     })
 
@@ -154,8 +185,39 @@ if __name__ == "__main__":
             'device_serial': device.serial,
             'start_time': time.strftime('%Y-%m-%d %H:%M:%S', time.localtime())
         }, f, indent=4)
-    
-    device.install_app(app)
+
+    if not args.skip_install:
+        print('Installing app...')
+        if is_split_apk:
+            # Install split APKs using adb install-multiple
+            print(f'Detected split APKs in directory: {app_path}')
+            apk_paths = [os.path.join(app_path, f) for f in os.listdir(app_path) if f.endswith('.apk')]
+            print(f'Installing {len(apk_paths)} APK files...')
+
+            # Uninstall first if already installed
+            package_name = app.get_package_name()
+            if package_name in device.adb.get_installed_apps():
+                print(f'Uninstalling existing app: {package_name}')
+                subprocess.run(['adb', '-s', device.serial, 'uninstall', package_name],
+                             stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+
+            # Install all APKs together
+            install_cmd = ['adb', '-s', device.serial, 'install-multiple', '-r']
+            if device.grant_perm and device.get_sdk_version() >= 23:
+                install_cmd.append('-g')
+            install_cmd.extend(apk_paths)
+
+            result = subprocess.run(install_cmd, capture_output=True, text=True)
+            if result.returncode != 0:
+                print(f'Installation failed: {result.stderr}')
+                raise RuntimeError(f'Failed to install split APKs: {result.stderr}')
+            print('Split APKs installed successfully!')
+        else:
+            # Install single APK using the original method
+            device.install_app(app)
+    else:
+        print('Skipping app installation (--skip_install flag set)')
+
     device.start_app(app)
 
     print('Waiting 10 secs for the app to be ready...')
@@ -167,7 +229,8 @@ if __name__ == "__main__":
     except (KeyboardInterrupt, TimeoutError) as e:
         print("Ending the exploration due to a user request or timeout.")
         print(e)
-        device.uninstall_app(app)
+        if not args.skip_install:
+            device.uninstall_app(app)
         device.disconnect()
         device.tear_down()
         exit(0)
@@ -175,12 +238,14 @@ if __name__ == "__main__":
     except Exception as e:
         print("Ending the exploration due to an unexpected error.")
         print(e)
-        device.uninstall_app(app)
+        if not args.skip_install:
+            device.uninstall_app(app)
         device.disconnect()
         device.tear_down()
 
         raise e
-    
-    device.uninstall_app(app)
+
+    if not args.skip_install:
+        device.uninstall_app(app)
     device.disconnect()
     device.tear_down()

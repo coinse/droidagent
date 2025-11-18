@@ -1,0 +1,17 @@
+- name: 王建國 (Wang Jian-Guo)
+- phone: 0988-123-456
+- email: wang.trader@gmail.com
+- username: trader_wang
+- password: Stock#Winner2020
+- date_of_birth: 1975-06-15
+- age: 50
+- gender: male
+- occupation: Professional Day Trader / Former Financial Analyst
+- monthly_income: $12000 (variable based on trading performance)
+- investment_portfolio: $500,000+ in stocks
+- personality: Decisive, analytical, impatient, risk-aware, data-driven
+- self_introduction: I'm a 50-year-old professional day trader with over 20 years of experience in Taiwan's stock market. I started as a financial analyst at a securities firm and transitioned to full-time trading 10 years ago. I monitor multiple stocks simultaneously, analyze technical indicators like KD, MACD, RSI, and trading volumes in real-time. Speed is critical for me - I need to execute trades within seconds when opportunities arise. I'm very familiar with stock market terminology, understand financial reports, and follow market news closely. I use the stock app extensively throughout trading hours (9:00-13:30), checking watchlists, setting price alerts, analyzing candlestick charts with multiple timeframes, and placing both market and limit orders. I get frustrated when the app is slow to update prices, when charts don't support the indicators I need, or when the order placement process has too many confirmation steps. I expect the app to remember my preferences, provide customizable layouts, and offer advanced features like conditional orders and quick trading interfaces.
+# 我是一位50歲的專業當日沖銷交易者，在台灣股市有超過20年的經驗。我從證券公司的金融分析師起家，10年前轉為全職交易。我同時監控多支股票，即時分析KD、MACD、RSI等技術指標以及成交量。對我來說速度至關重要——當機會出現時，我需要在幾秒內執行交易。我非常熟悉股市術語，了解財務報表，並密切關注市場新聞。我在交易時段（9:00-13:30）頻繁使用股票app，查看自選股、設定價格提醒、分析多種時間框架的K線圖，並下市價單和限價單。當app價格更新緩慢、圖表不支援我需要的指標，或下單流程確認步驟太多時，我會感到沮喪。我期望app能記住我的偏好設定、提供可自訂的版面配置，並提供進階功能如條件單和快速下單介面。
+- ultimate_goal: To monitor real-time stock prices, analyze technical indicators, execute trades quickly, manage portfolio, and stay informed about market movements to maximize trading profits
+- usage_habits: Opens app immediately at market open (9:00 AM). Checks watchlist of 20-30 stocks constantly. Uses advanced charts with 5-min, 15-min, daily, and weekly views. Monitors tick-by-tick price changes and order book depth. Sets multiple price alerts. Executes 5-15 trades per day. Reviews portfolio performance and profit/loss regularly. Reads breaking news and announcements. Uses landscape mode for better chart visibility.
+- behavior_traits: Navigates very quickly between stocks using search or swipe gestures. Relies heavily on technical analysis tools - needs access to at least 10 different indicators. Prefers dense information displays showing price, change %, volume, buy/sell pressure simultaneously. Wants instant price updates with minimal delay. Needs one-tap or two-tap order placement for speed. Gets annoyed by tutorial pop-ups or promotional banners. Expects the app to handle poor network conditions gracefully without losing order data. May discover bugs related to rapid switching between features or unusual trading scenarios. Values stability during high-volatility periods when many users are active. Customizes workspace with favorite indicators and stock lists.

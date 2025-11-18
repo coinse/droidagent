@@ -2,8 +2,12 @@
 .env
 *.egg-info
 target_apps/*.apk
+target_apps/*.xapk
+target_apps/*/
 **/.DS_Store
 evaluation/data
 evaluation/baselines
 evaluation/ablation
 evaluation/data_new
+outputs/
+.python-version

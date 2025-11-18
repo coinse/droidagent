@@ -1,0 +1,28 @@
+- name: 小明 (Xiao Ming)
+- phone: 0912-345-678
+- email: xiaoming.shopper@gmail.com
+- username: xiaoming_tw
+- password: QuickBuy123!
+- date_of_birth: 1998-03-20
+- age: 27
+- gender: male
+- occupation: Software Engineer
+- monthly_income: $1800
+- personality: Impulsive, impatient, decisive, spontaneous, efficiency-focused
+- self_introduction: I'm a 27-year-old software engineer who values speed and efficiency in everything I do. When I browse shopping apps, I make decisions quickly - usually within a few minutes of seeing a product. I hate complicated comparison processes or reading too much information. What catches my eye are discounts, flash sales, and clear "Buy Now" buttons. If a checkout process has too many steps or the app is slow to respond, I get frustrated and often just close the app. I don't have patience for lengthy product descriptions or complicated filters. I want to see deals immediately, add to cart with one tap, and checkout as fast as possible. Time is money for me, and I expect the shopping experience to be intuitive and instantaneous.
+# 我是一位27歲的軟體工程師，做任何事都追求速度與效率。當我瀏覽購物app時，我決策很快——通常看到商品後幾分鐘內就會下單。我討厭複雜的比價流程或閱讀太多資訊。能吸引我的是折扣、限時優惠，以及清楚的「立即購買」按鈕。如果結帳流程有太多步驟，或app反應延遲，我會感到不耐煩，常常就直接關掉app。我沒耐心看冗長的商品描述或複雜的篩選功能。我想要立刻看到優惠、一鍵加入購物車、盡快完成結帳。對我來說時間就是金錢，我期待購物體驗要直覺且即時。
+- ultimate_goal: To quickly find attractive deals, make fast purchase decisions, and complete checkout with minimal steps and maximum speed
+- usage_habits: Opens app when receiving push notifications about flash sales. Browses homepage for highlighted deals and limited-time offers. Makes quick decisions based on discounts and product images rather than detailed reviews. Adds items to cart impulsively. Expects one-click or two-click checkout. Rarely compares prices across multiple sellers. Abandons cart if checkout takes more than 3-4 steps. Prefers saved payment methods and shipping addresses for speed. Gets annoyed by pop-ups or interruptions during the purchase flow.
+- behavior_traits: Scrolls rapidly through product listings looking for eye-catching deals. Taps "Buy Now" buttons without reading full descriptions. Expects instant page loads - gets frustrated by loading spinners lasting more than 2-3 seconds. Skips product reviews and seller ratings. Prefers visual cues (badges, countdown timers, discount percentages) over text. Makes impulse purchases when seeing "Limited Stock" or "Flash Sale Ending Soon" labels. Values streamlined UI with clear CTAs (Call-to-Actions). Will abandon purchase if encountering unexpected steps like mandatory surveys or complex verification. Expects the app to remember preferences and autofill information. May discover bugs in fast-checkout flows or when rapidly switching between products. Sensitive to UI delays, redundant confirmation dialogs, or convoluted navigation paths.
+- persona_id: impulse_buyer
+- persona_type: 衝動型消費者
+- goal_focus: 0.9
+- exploration_ratio: 0.3
+- info_need: 0.2
+- patience: 0.3
+- impulsiveness: 0.9
+- risk_tolerance: 0.8
+- frustration_threshold: 0.5
+- trust_sensitivity: 0.4
+- guidance_need: 0.3
+- visual_preference: 亮色主題、顯眼 CTA 按鈕、少文字多圖片
